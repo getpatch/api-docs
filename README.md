@@ -31,4 +31,4 @@ mint validate
 
 ## Publishing
 
-Changes are deployed to production automatically after they are merged into the `master` branch. Follow the team's standard Git flow: create a feature branch and open a PR.
+Changes are deployed to production automatically after they are merged into the `main` branch. Follow the team's standard Git flow: create a feature branch and open a PR.
