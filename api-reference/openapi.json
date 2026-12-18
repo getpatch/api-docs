@@ -188,7 +188,7 @@
                 "examples": {
                   "Valid request": {
                     "value": {
-                      "request_uid": "af42aa113b4148ec86f3ed7324f24242"
+                      "request_uid": "f2edce8e783e4a42a50029a5ea0b0fe4"
                     },
                     "summary": "Valid request"
                   }
@@ -695,7 +695,7 @@
                   },
                   "Details request result": {
                     "value": {
-                      "request_uid": "f2edce8e783e4a42a50029a5ea0b0fe4",
+                      "request_uid": "65a2763e2d0d40c3a3b0b5aa18199749",
                       "status": "complete",
                       "error_code": null,
                       "results": [
@@ -1130,7 +1130,7 @@
                   },
                   "Reserved benefits": {
                     "value": {
-                      "request_uid": "f2edce8e783e4a42a50029a5ea0b0fe4",
+                      "request_uid": "65a2763e2d0d40c3a3b0b5aa18199749",
                       "status": "complete",
                       "error_code": null,
                       "results": [
@@ -1843,7 +1843,7 @@
                 "examples": {
                   "Details request result": {
                     "value": {
-                      "request_uid": "f2edce8e783e4a42a50029a5ea0b0fe4",
+                      "request_uid": "65a2763e2d0d40c3a3b0b5aa18199749",
                       "status": "complete",
                       "error_code": null,
                       "results": [
@@ -2288,7 +2288,7 @@
                 "examples": {
                   "Successful request": {
                     "value": {
-                      "request_uid": "af42aa113b4148ec86f3ed7324f24242"
+                      "request_uid": "65a2763e2d0d40c3a3b0b5aa18199749"
                     }
                   }
                 }
